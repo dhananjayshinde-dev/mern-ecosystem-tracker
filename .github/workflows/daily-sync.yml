@@ -41,8 +41,8 @@ jobs:
 
       - name: Commit and push updated metrics
         run: |
-          git config user.name "Dhananjay8010"
-          git config user.email "dns801087@gmail.com"
+          git config user.name "dhananjayshinde-dev"
+          git config user.email "150016082+dhananjayshinde-dev@users.noreply.github.com"
 
           git add data/ assets/mern-trends.svg README.md
 
