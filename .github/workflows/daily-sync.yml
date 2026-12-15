@@ -1,0 +1,56 @@
+name: Daily MERN Ecosystem Sync
+
+on:
+  schedule:
+    # Runs daily at 10:00 AM IST (04:30 UTC)
+    - cron: '30 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mern-ecosystem-daily-sync
+  cancel-in-progress: false
+
+jobs:
+  sync-trends:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Collect MERN npm & GitHub metrics
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node src/collector.js
+
+      - name: Generate SVG trend chart
+        run: node src/generateChart.js
+
+      - name: Update README dashboard
+        run: node src/updateReadme.js
+
+      - name: Commit and push updated metrics
+        run: |
+          git config user.name "Dhananjay8010"
+          git config user.email "dns801087@gmail.com"
+
+          git add data/ assets/mern-trends.svg README.md
+
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+
+          SYNC_DATE=$(TZ='Asia/Kolkata' date +'%Y-%m-%d')
+          git commit -m "data(sync): update MERN metrics and SVG trend chart for ${SYNC_DATE}"
+          git push origin main

@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-16",
+  "syncedAtIst": "16 Dec 2026, 02:17 am IST",
+  "syncedAtShortIst": "2026-12-16 02:17 IST",
+  "syncedAtUtc": "2026-12-15T20:47:11.411Z",
+  "packages": {
+    "react": {
+      "name": "react",
+      "version": "19.3.1",
+      "weeklyDownloads": 295477741,
+      "periodStart": "2026-12-08",
+      "periodEnd": "2026-12-14",
+      "deltaDownloads": 0,
+      "deltaPercent": 0,
+      "stale": false
+    },
+    "express": {
+      "name": "express",
+      "version": "5.3.0",
+      "weeklyDownloads": 227455182,
+      "periodStart": "2026-12-08",
+      "periodEnd": "2026-12-14",
+      "deltaDownloads": 0,
+      "deltaPercent": 0,
+      "stale": false
+    },
+    "mongoose": {
+      "name": "mongoose",
+      "version": "9.13.6",
+      "weeklyDownloads": 9543034,
+      "periodStart": "2026-12-08",
+      "periodEnd": "2026-12-14",
+      "deltaDownloads": 0,
+      "deltaPercent": 0,
+      "stale": false
+    },
+    "mongodb": {
+      "name": "mongodb",
+      "version": "7.10.0",
+      "weeklyDownloads": 23140228,
+      "periodStart": "2026-12-08",
+      "periodEnd": "2026-12-14",
+      "deltaDownloads": 0,
+      "deltaPercent": 0,
+      "stale": false
+    },
+    "vite": {
+      "name": "vite",
+      "version": "8.4.4",
+      "weeklyDownloads": 317389986,
+      "periodStart": "2026-12-08",
+      "periodEnd": "2026-12-14",
+      "deltaDownloads": 0,
+      "deltaPercent": 0,
+      "stale": false
+    },
+    "next": {
+      "name": "next",
+      "version": "16.5.2",
+      "weeklyDownloads": 95293893,
+      "periodStart": "2026-12-08",
+      "periodEnd": "2026-12-14",
+      "deltaDownloads": 0,
+      "deltaPercent": 0,
+      "stale": false
+    }
+  },
+  "trendingRepos": [
+    {
+      "fullName": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "language": "JavaScript",
+      "stars": 7728,
+      "forks": 735,
+      "createdAt": "2026-12-06T05:12:35Z"
+    },
+    {
+      "fullName": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+      "language": "TypeScript",
+      "stars": 3428,
+      "forks": 389,
+      "createdAt": "2026-12-09T12:17:22Z"
+    },
+    {
+      "fullName": "mrnote-ai/MRNote",
+      "url": "https://github.com/mrnote-ai/MRNote",
+      "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+      "language": "TypeScript",
+      "stars": 3139,
+      "forks": 253,
+      "createdAt": "2026-12-02T12:46:30Z"
+    },
+    {
+      "fullName": "xikhar/pixelcore",
+      "url": "https://github.com/xikhar/pixelcore",
+      "description": "An Agent Skill for making pixel art games and animations",
+      "language": "JavaScript",
+      "stars": 3036,
+      "forks": 239,
+      "createdAt": "2026-12-04T00:52:37Z"
+    },
+    {
+      "fullName": "anomalyco/tear",
+      "url": "https://github.com/anomalyco/tear",
+      "description": "Deterministic simulation and model-based testing. Verify your code.",
+      "language": "TypeScript",
+      "stars": 1885,
+      "forks": 54,
+      "createdAt": "2026-12-10T17:27:35Z"
+    }
+  ],
+  "meta": {
+    "packageCount": 6,
+    "repoCount": 5,
+    "warnings": []
+  }
+}
