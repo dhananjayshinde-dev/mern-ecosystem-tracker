@@ -1,8 +1,8 @@
 {
   "date": "2026-12-16",
-  "syncedAtIst": "16 Dec 2026, 02:17 am IST",
-  "syncedAtShortIst": "2026-12-16 02:17 IST",
-  "syncedAtUtc": "2026-12-15T20:47:11.411Z",
+  "syncedAtIst": "16 Dec 2026, 02:30 am IST",
+  "syncedAtShortIst": "2026-12-16 02:30 IST",
+  "syncedAtUtc": "2026-12-15T21:00:42.089Z",
   "packages": {
     "react": {
       "name": "react",
@@ -80,7 +80,7 @@
       "url": "https://github.com/Misakago/langcore-live2d-studio",
       "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
       "language": "TypeScript",
-      "stars": 3428,
+      "stars": 3429,
       "forks": 389,
       "createdAt": "2026-12-09T12:17:22Z"
     },
@@ -89,7 +89,7 @@
       "url": "https://github.com/mrnote-ai/MRNote",
       "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
       "language": "TypeScript",
-      "stars": 3139,
+      "stars": 3138,
       "forks": 253,
       "createdAt": "2026-12-02T12:46:30Z"
     },
@@ -107,7 +107,7 @@
       "url": "https://github.com/anomalyco/tear",
       "description": "Deterministic simulation and model-based testing. Verify your code.",
       "language": "TypeScript",
-      "stars": 1885,
+      "stars": 1886,
       "forks": 54,
       "createdAt": "2026-12-10T17:27:35Z"
     }

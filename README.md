@@ -23,12 +23,12 @@ A **100% free, zero-dependency, cloud-automated** analytics pipeline built with 
 | # | Repository | Language | Stars | Description |
 | :---: | :--- | :--- | :---: | :--- |
 | 1 | [**HKUDS/Game-Anything**](https://github.com/HKUDS/Game-Anything) | `JavaScript` | ⭐ 7,728 | Game-Anything: Play Games. Learn Anything |
-| 2 | [**Misakago/langcore-live2d-studio**](https://github.com/Misakago/langcore-live2d-studio) | `TypeScript` | ⭐ 3,428 | LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台 |
-| 3 | [**mrnote-ai/MRNote**](https://github.com/mrnote-ai/MRNote) | `TypeScript` | ⭐ 3,139 | There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that ... |
+| 2 | [**Misakago/langcore-live2d-studio**](https://github.com/Misakago/langcore-live2d-studio) | `TypeScript` | ⭐ 3,429 | LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台 |
+| 3 | [**mrnote-ai/MRNote**](https://github.com/mrnote-ai/MRNote) | `TypeScript` | ⭐ 3,138 | There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that ... |
 | 4 | [**xikhar/pixelcore**](https://github.com/xikhar/pixelcore) | `JavaScript` | ⭐ 3,036 | An Agent Skill for making pixel art games and animations |
-| 5 | [**anomalyco/tear**](https://github.com/anomalyco/tear) | `TypeScript` | ⭐ 1,885 | Deterministic simulation and model-based testing. Verify your code. |
+| 5 | [**anomalyco/tear**](https://github.com/anomalyco/tear) | `TypeScript` | ⭐ 1,886 | Deterministic simulation and model-based testing. Verify your code. |
 
-> **Last Synced (IST):** `16 Dec 2026, 02:17 am IST` · **History Window:** `1/30` day(s) · **Raw Snapshot:** [`data/latest.json`](./data/latest.json)
+> **Last Synced (IST):** `16 Dec 2026, 02:30 am IST` · **History Window:** `1/30` day(s) · **Raw Snapshot:** [`data/latest.json`](./data/latest.json)
 <!-- DASHBOARD-END -->
 
 ---
