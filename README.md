@@ -11,24 +11,24 @@ A **100% free, zero-dependency, cloud-automated** analytics pipeline built with 
 
 | Package | Latest Version | Weekly Downloads | Day-over-Day Change | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| [**React**](https://www.npmjs.com/package/react) (`react`) | `v19.3.1` | **295,477,741** (295.5M) | ➖ 0.00% (0) | ✅ Live |
-| [**Express**](https://www.npmjs.com/package/express) (`express`) | `v5.3.0` | **227,455,182** (227.5M) | ➖ 0.00% (0) | ✅ Live |
-| [**Mongoose**](https://www.npmjs.com/package/mongoose) (`mongoose`) | `v9.13.6` | **9,543,034** (9.5M) | ➖ 0.00% (0) | ✅ Live |
-| [**MongoDB Driver**](https://www.npmjs.com/package/mongodb) (`mongodb`) | `v7.10.0` | **23,140,228** (23.1M) | ➖ 0.00% (0) | ✅ Live |
-| [**Vite**](https://www.npmjs.com/package/vite) (`vite`) | `v8.4.4` | **317,389,986** (317.4M) | ➖ 0.00% (0) | ✅ Live |
-| [**Next.js**](https://www.npmjs.com/package/next) (`next`) | `v16.5.2` | **95,293,893** (95.3M) | ➖ 0.00% (0) | ✅ Live |
+| [**React**](https://www.npmjs.com/package/react) (`react`) | `v19.3.1` | **297,604,908** (297.6M) | 📈 +0.72% (+2.1M) | ✅ Live |
+| [**Express**](https://www.npmjs.com/package/express) (`express`) | `v5.3.0` | **228,680,388** (228.7M) | 📈 +0.54% (+1.2M) | ✅ Live |
+| [**Mongoose**](https://www.npmjs.com/package/mongoose) (`mongoose`) | `v9.13.6` | **9,474,868** (9.5M) | 📉 -0.71% (-68166) | ✅ Live |
+| [**MongoDB Driver**](https://www.npmjs.com/package/mongodb) (`mongodb`) | `v7.10.1` | **23,272,611** (23.3M) | 📈 +0.57% (+132.4K) | ✅ Live |
+| [**Vite**](https://www.npmjs.com/package/vite) (`vite`) | `v8.4.4` | **320,126,999** (320.1M) | 📈 +0.86% (+2.7M) | ✅ Live |
+| [**Next.js**](https://www.npmjs.com/package/next) (`next`) | `v16.5.2` | **95,983,522** (96.0M) | 📈 +0.72% (+689.6K) | ✅ Live |
 
 ### 🔥 Top 5 Trending JavaScript / TypeScript Repositories
 
 | # | Repository | Language | Stars | Description |
 | :---: | :--- | :--- | :---: | :--- |
-| 1 | [**HKUDS/Game-Anything**](https://github.com/HKUDS/Game-Anything) | `JavaScript` | ⭐ 7,728 | Game-Anything: Play Games. Learn Anything |
-| 2 | [**Misakago/langcore-live2d-studio**](https://github.com/Misakago/langcore-live2d-studio) | `TypeScript` | ⭐ 3,429 | LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台 |
-| 3 | [**mrnote-ai/MRNote**](https://github.com/mrnote-ai/MRNote) | `TypeScript` | ⭐ 3,138 | There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that ... |
-| 4 | [**xikhar/pixelcore**](https://github.com/xikhar/pixelcore) | `JavaScript` | ⭐ 3,036 | An Agent Skill for making pixel art games and animations |
-| 5 | [**anomalyco/tear**](https://github.com/anomalyco/tear) | `TypeScript` | ⭐ 1,886 | Deterministic simulation and model-based testing. Verify your code. |
+| 1 | [**HKUDS/Game-Anything**](https://github.com/HKUDS/Game-Anything) | `JavaScript` | ⭐ 7,996 | Game-Anything: Play Games. Learn Anything |
+| 2 | [**Misakago/langcore-live2d-studio**](https://github.com/Misakago/langcore-live2d-studio) | `TypeScript` | ⭐ 3,518 | LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台 |
+| 3 | [**xikhar/pixelcore**](https://github.com/xikhar/pixelcore) | `JavaScript` | ⭐ 3,084 | An Agent Skill for making pixel art games and animations |
+| 4 | [**anomalyco/tear**](https://github.com/anomalyco/tear) | `TypeScript` | ⭐ 1,937 | Deterministic simulation and model-based testing. Verify your code. |
+| 5 | [**Aditya1404Sal/wasmdroid**](https://github.com/Aditya1404Sal/wasmdroid) | `JavaScript` | ⭐ 1,838 | 📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a re... |
 
-> **Last Synced (IST):** `16 Dec 2026, 02:30 am IST` · **History Window:** `1/30` day(s) · **Raw Snapshot:** [`data/latest.json`](./data/latest.json)
+> **Last Synced (IST):** `16 Dec 2026, 09:00 pm IST` · **History Window:** `1/30` day(s) · **Raw Snapshot:** [`data/latest.json`](./data/latest.json)
 <!-- DASHBOARD-END -->
 
 ---
