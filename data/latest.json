@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-16",
-  "syncedAtIst": "16 Dec 2026, 09:00 pm IST",
-  "syncedAtShortIst": "2026-12-16 21:00 IST",
-  "syncedAtUtc": "2026-12-16T15:30:53.985Z",
+  "date": "2026-12-17",
+  "syncedAtIst": "17 Dec 2026, 04:37 pm IST",
+  "syncedAtShortIst": "2026-12-17 16:37 IST",
+  "syncedAtUtc": "2026-12-17T11:07:43.761Z",
   "packages": {
     "react": {
       "name": "react",
@@ -10,8 +10,8 @@
       "weeklyDownloads": 297604908,
       "periodStart": "2026-12-09",
       "periodEnd": "2026-12-15",
-      "deltaDownloads": 2127167,
-      "deltaPercent": 0.72,
+      "deltaDownloads": 0,
+      "deltaPercent": 0,
       "stale": false
     },
     "express": {
@@ -20,8 +20,8 @@
       "weeklyDownloads": 228680388,
       "periodStart": "2026-12-09",
       "periodEnd": "2026-12-15",
-      "deltaDownloads": 1225206,
-      "deltaPercent": 0.54,
+      "deltaDownloads": 0,
+      "deltaPercent": 0,
       "stale": false
     },
     "mongoose": {
@@ -30,8 +30,8 @@
       "weeklyDownloads": 9474868,
       "periodStart": "2026-12-09",
       "periodEnd": "2026-12-15",
-      "deltaDownloads": -68166,
-      "deltaPercent": -0.71,
+      "deltaDownloads": 0,
+      "deltaPercent": 0,
       "stale": false
     },
     "mongodb": {
@@ -40,8 +40,8 @@
       "weeklyDownloads": 23272611,
       "periodStart": "2026-12-09",
       "periodEnd": "2026-12-15",
-      "deltaDownloads": 132383,
-      "deltaPercent": 0.57,
+      "deltaDownloads": 0,
+      "deltaPercent": 0,
       "stale": false
     },
     "vite": {
@@ -50,18 +50,18 @@
       "weeklyDownloads": 320126999,
       "periodStart": "2026-12-09",
       "periodEnd": "2026-12-15",
-      "deltaDownloads": 2737013,
-      "deltaPercent": 0.86,
+      "deltaDownloads": 0,
+      "deltaPercent": 0,
       "stale": false
     },
     "next": {
       "name": "next",
-      "version": "16.5.2",
+      "version": "16.5.3",
       "weeklyDownloads": 95983522,
       "periodStart": "2026-12-09",
       "periodEnd": "2026-12-15",
-      "deltaDownloads": 689629,
-      "deltaPercent": 0.72,
+      "deltaDownloads": 0,
+      "deltaPercent": 0,
       "stale": false
     }
   },
@@ -71,17 +71,26 @@
       "url": "https://github.com/HKUDS/Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything",
       "language": "JavaScript",
-      "stars": 7996,
-      "forks": 762,
+      "stars": 8139,
+      "forks": 780,
       "createdAt": "2026-12-06T05:12:35Z"
+    },
+    {
+      "fullName": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "language": "JavaScript",
+      "stars": 4019,
+      "forks": 577,
+      "createdAt": "2026-12-14T22:23:08Z"
     },
     {
       "fullName": "Misakago/langcore-live2d-studio",
       "url": "https://github.com/Misakago/langcore-live2d-studio",
       "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
       "language": "TypeScript",
-      "stars": 3518,
-      "forks": 395,
+      "stars": 3581,
+      "forks": 404,
       "createdAt": "2026-12-09T12:17:22Z"
     },
     {
@@ -89,26 +98,17 @@
       "url": "https://github.com/xikhar/pixelcore",
       "description": "An Agent Skill for making pixel art games and animations",
       "language": "JavaScript",
-      "stars": 3084,
-      "forks": 240,
+      "stars": 3123,
+      "forks": 241,
       "createdAt": "2026-12-04T00:52:37Z"
-    },
-    {
-      "fullName": "anomalyco/tear",
-      "url": "https://github.com/anomalyco/tear",
-      "description": "Deterministic simulation and model-based testing. Verify your code.",
-      "language": "TypeScript",
-      "stars": 1937,
-      "forks": 56,
-      "createdAt": "2026-12-10T17:27:35Z"
     },
     {
       "fullName": "Aditya1404Sal/wasmdroid",
       "url": "https://github.com/Aditya1404Sal/wasmdroid",
       "description": "📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: pick your Android, drop in an APK, and it runs.",
       "language": "JavaScript",
-      "stars": 1838,
-      "forks": 215,
+      "stars": 1997,
+      "forks": 232,
       "createdAt": "2026-12-06T06:16:11Z"
     }
   ],
