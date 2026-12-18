@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-18",
+  "syncedAtIst": "18 Dec 2026, 04:10 pm IST",
+  "syncedAtShortIst": "2026-12-18 16:10 IST",
+  "syncedAtUtc": "2026-12-18T10:40:59.931Z",
+  "packages": {
+    "react": {
+      "name": "react",
+      "version": "19.3.1",
+      "weeklyDownloads": 298691392,
+      "periodStart": "2026-12-10",
+      "periodEnd": "2026-12-16",
+      "deltaDownloads": 1086484,
+      "deltaPercent": 0.37,
+      "stale": false
+    },
+    "express": {
+      "name": "express",
+      "version": "5.3.0",
+      "weeklyDownloads": 228528396,
+      "periodStart": "2026-12-10",
+      "periodEnd": "2026-12-16",
+      "deltaDownloads": -151992,
+      "deltaPercent": -0.07,
+      "stale": false
+    },
+    "mongoose": {
+      "name": "mongoose",
+      "version": "9.13.6",
+      "weeklyDownloads": 9273999,
+      "periodStart": "2026-12-10",
+      "periodEnd": "2026-12-16",
+      "deltaDownloads": -200869,
+      "deltaPercent": -2.12,
+      "stale": false
+    },
+    "mongodb": {
+      "name": "mongodb",
+      "version": "7.10.1",
+      "weeklyDownloads": 23065103,
+      "periodStart": "2026-12-10",
+      "periodEnd": "2026-12-16",
+      "deltaDownloads": -207508,
+      "deltaPercent": -0.89,
+      "stale": false
+    },
+    "vite": {
+      "name": "vite",
+      "version": "8.4.4",
+      "weeklyDownloads": 322141710,
+      "periodStart": "2026-12-10",
+      "periodEnd": "2026-12-16",
+      "deltaDownloads": 2014711,
+      "deltaPercent": 0.63,
+      "stale": false
+    },
+    "next": {
+      "name": "next",
+      "version": "16.5.3",
+      "weeklyDownloads": 96628899,
+      "periodStart": "2026-12-10",
+      "periodEnd": "2026-12-16",
+      "deltaDownloads": 645377,
+      "deltaPercent": 0.67,
+      "stale": false
+    }
+  },
+  "trendingRepos": [
+    {
+      "fullName": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "language": "JavaScript",
+      "stars": 8301,
+      "forks": 800,
+      "createdAt": "2026-12-06T05:12:35Z"
+    },
+    {
+      "fullName": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "language": "JavaScript",
+      "stars": 5252,
+      "forks": 733,
+      "createdAt": "2026-12-14T22:23:08Z"
+    },
+    {
+      "fullName": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+      "language": "TypeScript",
+      "stars": 3631,
+      "forks": 415,
+      "createdAt": "2026-12-09T12:17:22Z"
+    },
+    {
+      "fullName": "Aditya1404Sal/wasmdroid",
+      "url": "https://github.com/Aditya1404Sal/wasmdroid",
+      "description": "📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: pick your Android, drop in an APK, and it runs.",
+      "language": "JavaScript",
+      "stars": 2075,
+      "forks": 242,
+      "createdAt": "2026-12-06T06:16:11Z"
+    },
+    {
+      "fullName": "anomalyco/tear",
+      "url": "https://github.com/anomalyco/tear",
+      "description": "Deterministic simulation and model-based testing. Verify your code.",
+      "language": "TypeScript",
+      "stars": 2010,
+      "forks": 63,
+      "createdAt": "2026-12-10T17:27:35Z"
+    }
+  ],
+  "meta": {
+    "packageCount": 6,
+    "repoCount": 5,
+    "warnings": []
+  }
+}
