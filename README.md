@@ -11,24 +11,24 @@ A **100% free, zero-dependency, cloud-automated** analytics pipeline built with 
 
 | Package | Latest Version | Weekly Downloads | Day-over-Day Change | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| [**React**](https://www.npmjs.com/package/react) (`react`) | `v19.3.1` | **296,927,188** (296.9M) | 📉 -0.22% (-661188) | ✅ Live |
-| [**Express**](https://www.npmjs.com/package/express) (`express`) | `v5.3.0` | **224,986,697** (225.0M) | 📉 -0.31% (-690393) | ✅ Live |
-| [**Mongoose**](https://www.npmjs.com/package/mongoose) (`mongoose`) | `v9.13.6` | **9,106,911** (9.1M) | 📉 -0.16% (-14328) | ✅ Live |
-| [**MongoDB Driver**](https://www.npmjs.com/package/mongodb) (`mongodb`) | `v7.10.1` | **22,564,087** (22.6M) | 📉 -0.38% (-86104) | ✅ Live |
-| [**Vite**](https://www.npmjs.com/package/vite) (`vite`) | `v8.4.5` | **321,874,516** (321.9M) | 📉 -0.12% (-386561) | ✅ Live |
-| [**Next.js**](https://www.npmjs.com/package/next) (`next`) | `v16.5.3` | **95,723,648** (95.7M) | 📈 +0.00% (+1.0K) | ✅ Live |
+| [**React**](https://www.npmjs.com/package/react) (`react`) | `v19.3.1` | **294,549,902** (294.5M) | 📉 -0.80% (-2377286) | ✅ Live |
+| [**Express**](https://www.npmjs.com/package/express) (`express`) | `v5.3.0` | **222,194,317** (222.2M) | 📉 -1.24% (-2792380) | ✅ Live |
+| [**Mongoose**](https://www.npmjs.com/package/mongoose) (`mongoose`) | `v9.13.6` | **9,020,128** (9.0M) | 📉 -0.95% (-86783) | ✅ Live |
+| [**MongoDB Driver**](https://www.npmjs.com/package/mongodb) (`mongodb`) | `v8.0.0` | **22,246,185** (22.2M) | 📉 -1.41% (-317902) | ✅ Live |
+| [**Vite**](https://www.npmjs.com/package/vite) (`vite`) | `v8.4.5` | **319,344,787** (319.3M) | 📉 -0.79% (-2529729) | ✅ Live |
+| [**Next.js**](https://www.npmjs.com/package/next) (`next`) | `v16.5.3` | **95,189,795** (95.2M) | 📉 -0.56% (-533853) | ✅ Live |
 
 ### 🔥 Top 5 Trending JavaScript / TypeScript Repositories
 
 | # | Repository | Language | Stars | Description |
 | :---: | :--- | :--- | :---: | :--- |
-| 1 | [**saadkamal/opensky**](https://github.com/saadkamal/opensky) | `JavaScript` | ⭐ 6,858 | The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your des... |
-| 2 | [**azakhary/humanoit**](https://github.com/azakhary/humanoit) | `JavaScript` | ⭐ 5,887 | Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment ... |
-| 3 | [**Misakago/langcore-live2d-studio**](https://github.com/Misakago/langcore-live2d-studio) | `TypeScript` | ⭐ 3,827 | LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台 |
-| 4 | [**future-agi/omega**](https://github.com/future-agi/omega) | `TypeScript` | ⭐ 2,569 | Next-generation open-source framework for long-running, self-improving autonomous AI agents and a... |
-| 5 | [**SirilLM/siri-llm**](https://github.com/SirilLM/siri-llm) | `JavaScript` | ⭐ 2,456 | Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 |
+| 1 | [**saadkamal/opensky**](https://github.com/saadkamal/opensky) | `JavaScript` | ⭐ 7,260 | The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your des... |
+| 2 | [**azakhary/humanoit**](https://github.com/azakhary/humanoit) | `JavaScript` | ⭐ 6,551 | Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment ... |
+| 3 | [**Misakago/langcore-live2d-studio**](https://github.com/Misakago/langcore-live2d-studio) | `TypeScript` | ⭐ 3,875 | LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台 |
+| 4 | [**future-agi/omega**](https://github.com/future-agi/omega) | `TypeScript` | ⭐ 2,715 | Next-generation open-source framework for long-running, self-improving autonomous AI agents and a... |
+| 5 | [**SirilLM/siri-llm**](https://github.com/SirilLM/siri-llm) | `JavaScript` | ⭐ 2,578 | Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 |
 
-> **Last Synced (IST):** `21 Dec 2026, 05:36 pm IST` · **History Window:** `6/30` day(s) · **Raw Snapshot:** [`data/latest.json`](./data/latest.json)
+> **Last Synced (IST):** `22 Dec 2026, 05:23 pm IST` · **History Window:** `7/30` day(s) · **Raw Snapshot:** [`data/latest.json`](./data/latest.json)
 <!-- DASHBOARD-END -->
 
 ---

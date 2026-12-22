@@ -1,67 +1,67 @@
 {
-  "date": "2026-12-21",
-  "syncedAtIst": "21 Dec 2026, 05:36 pm IST",
-  "syncedAtShortIst": "2026-12-21 17:36 IST",
-  "syncedAtUtc": "2026-12-21T12:06:40.522Z",
+  "date": "2026-12-22",
+  "syncedAtIst": "22 Dec 2026, 05:23 pm IST",
+  "syncedAtShortIst": "2026-12-22 17:23 IST",
+  "syncedAtUtc": "2026-12-22T11:53:00.531Z",
   "packages": {
     "react": {
       "name": "react",
       "version": "19.3.1",
-      "weeklyDownloads": 296927188,
-      "periodStart": "2026-12-14",
-      "periodEnd": "2026-12-20",
-      "deltaDownloads": -661188,
-      "deltaPercent": -0.22,
+      "weeklyDownloads": 294549902,
+      "periodStart": "2026-12-15",
+      "periodEnd": "2026-12-21",
+      "deltaDownloads": -2377286,
+      "deltaPercent": -0.8,
       "stale": false
     },
     "express": {
       "name": "express",
       "version": "5.3.0",
-      "weeklyDownloads": 224986697,
-      "periodStart": "2026-12-14",
-      "periodEnd": "2026-12-20",
-      "deltaDownloads": -690393,
-      "deltaPercent": -0.31,
+      "weeklyDownloads": 222194317,
+      "periodStart": "2026-12-15",
+      "periodEnd": "2026-12-21",
+      "deltaDownloads": -2792380,
+      "deltaPercent": -1.24,
       "stale": false
     },
     "mongoose": {
       "name": "mongoose",
       "version": "9.13.6",
-      "weeklyDownloads": 9106911,
-      "periodStart": "2026-12-14",
-      "periodEnd": "2026-12-20",
-      "deltaDownloads": -14328,
-      "deltaPercent": -0.16,
+      "weeklyDownloads": 9020128,
+      "periodStart": "2026-12-15",
+      "periodEnd": "2026-12-21",
+      "deltaDownloads": -86783,
+      "deltaPercent": -0.95,
       "stale": false
     },
     "mongodb": {
       "name": "mongodb",
-      "version": "7.10.1",
-      "weeklyDownloads": 22564087,
-      "periodStart": "2026-12-14",
-      "periodEnd": "2026-12-20",
-      "deltaDownloads": -86104,
-      "deltaPercent": -0.38,
+      "version": "8.0.0",
+      "weeklyDownloads": 22246185,
+      "periodStart": "2026-12-15",
+      "periodEnd": "2026-12-21",
+      "deltaDownloads": -317902,
+      "deltaPercent": -1.41,
       "stale": false
     },
     "vite": {
       "name": "vite",
       "version": "8.4.5",
-      "weeklyDownloads": 321874516,
-      "periodStart": "2026-12-14",
-      "periodEnd": "2026-12-20",
-      "deltaDownloads": -386561,
-      "deltaPercent": -0.12,
+      "weeklyDownloads": 319344787,
+      "periodStart": "2026-12-15",
+      "periodEnd": "2026-12-21",
+      "deltaDownloads": -2529729,
+      "deltaPercent": -0.79,
       "stale": false
     },
     "next": {
       "name": "next",
       "version": "16.5.3",
-      "weeklyDownloads": 95723648,
-      "periodStart": "2026-12-14",
-      "periodEnd": "2026-12-20",
-      "deltaDownloads": 1031,
-      "deltaPercent": 0,
+      "weeklyDownloads": 95189795,
+      "periodStart": "2026-12-15",
+      "periodEnd": "2026-12-21",
+      "deltaDownloads": -533853,
+      "deltaPercent": -0.56,
       "stale": false
     }
   },
@@ -71,8 +71,8 @@
       "url": "https://github.com/saadkamal/opensky",
       "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
       "language": "JavaScript",
-      "stars": 6858,
-      "forks": 994,
+      "stars": 7260,
+      "forks": 1047,
       "createdAt": "2026-12-14T22:23:08Z"
     },
     {
@@ -80,8 +80,8 @@
       "url": "https://github.com/azakhary/humanoit",
       "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
       "language": "JavaScript",
-      "stars": 5887,
-      "forks": 877,
+      "stars": 6551,
+      "forks": 945,
       "createdAt": "2026-12-15T16:09:30Z"
     },
     {
@@ -89,8 +89,8 @@
       "url": "https://github.com/Misakago/langcore-live2d-studio",
       "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
       "language": "TypeScript",
-      "stars": 3827,
-      "forks": 437,
+      "stars": 3875,
+      "forks": 445,
       "createdAt": "2026-12-09T12:17:22Z"
     },
     {
@@ -98,8 +98,8 @@
       "url": "https://github.com/future-agi/omega",
       "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
       "language": "TypeScript",
-      "stars": 2569,
-      "forks": 89,
+      "stars": 2715,
+      "forks": 90,
       "createdAt": "2026-12-10T07:24:56Z"
     },
     {
@@ -107,8 +107,8 @@
       "url": "https://github.com/SirilLM/siri-llm",
       "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
       "language": "JavaScript",
-      "stars": 2456,
-      "forks": 294,
+      "stars": 2578,
+      "forks": 304,
       "createdAt": "2026-12-16T14:01:50Z"
     }
   ],
