@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-23",
+  "syncedAtIst": "23 Dec 2026, 05:11 pm IST",
+  "syncedAtShortIst": "2026-12-23 17:11 IST",
+  "syncedAtUtc": "2026-12-23T11:41:58.143Z",
+  "packages": {
+    "react": {
+      "name": "react",
+      "version": "19.3.1",
+      "weeklyDownloads": 294549902,
+      "periodStart": "2026-12-15",
+      "periodEnd": "2026-12-21",
+      "deltaDownloads": 0,
+      "deltaPercent": 0,
+      "stale": false
+    },
+    "express": {
+      "name": "express",
+      "version": "5.3.0",
+      "weeklyDownloads": 222194317,
+      "periodStart": "2026-12-15",
+      "periodEnd": "2026-12-21",
+      "deltaDownloads": 0,
+      "deltaPercent": 0,
+      "stale": false
+    },
+    "mongoose": {
+      "name": "mongoose",
+      "version": "9.13.6",
+      "weeklyDownloads": 9020128,
+      "periodStart": "2026-12-15",
+      "periodEnd": "2026-12-21",
+      "deltaDownloads": 0,
+      "deltaPercent": 0,
+      "stale": false
+    },
+    "mongodb": {
+      "name": "mongodb",
+      "version": "8.0.0",
+      "weeklyDownloads": 22246185,
+      "periodStart": "2026-12-15",
+      "periodEnd": "2026-12-21",
+      "deltaDownloads": 0,
+      "deltaPercent": 0,
+      "stale": false
+    },
+    "vite": {
+      "name": "vite",
+      "version": "8.4.5",
+      "weeklyDownloads": 319344787,
+      "periodStart": "2026-12-15",
+      "periodEnd": "2026-12-21",
+      "deltaDownloads": 0,
+      "deltaPercent": 0,
+      "stale": false
+    },
+    "next": {
+      "name": "next",
+      "version": "16.5.3",
+      "weeklyDownloads": 95189795,
+      "periodStart": "2026-12-15",
+      "periodEnd": "2026-12-21",
+      "deltaDownloads": 0,
+      "deltaPercent": 0,
+      "stale": false
+    }
+  },
+  "trendingRepos": [
+    {
+      "fullName": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "language": "JavaScript",
+      "stars": 7653,
+      "forks": 1127,
+      "createdAt": "2026-12-14T22:23:08Z"
+    },
+    {
+      "fullName": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "language": "JavaScript",
+      "stars": 7043,
+      "forks": 1028,
+      "createdAt": "2026-12-15T16:09:30Z"
+    },
+    {
+      "fullName": "future-agi/omega",
+      "url": "https://github.com/future-agi/omega",
+      "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "language": "TypeScript",
+      "stars": 2904,
+      "forks": 101,
+      "createdAt": "2026-12-10T07:24:56Z"
+    },
+    {
+      "fullName": "SirilLM/siri-llm",
+      "url": "https://github.com/SirilLM/siri-llm",
+      "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "language": "JavaScript",
+      "stars": 2668,
+      "forks": 311,
+      "createdAt": "2026-12-16T14:01:50Z"
+    },
+    {
+      "fullName": "nexu-io/opentv",
+      "url": "https://github.com/nexu-io/opentv",
+      "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+      "language": "TypeScript",
+      "stars": 2294,
+      "forks": 455,
+      "createdAt": "2026-12-14T16:35:31Z"
+    }
+  ],
+  "meta": {
+    "packageCount": 6,
+    "repoCount": 5,
+    "warnings": []
+  }
+}
