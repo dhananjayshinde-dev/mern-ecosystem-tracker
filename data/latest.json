@@ -1,67 +1,67 @@
 {
-  "date": "2026-12-26",
-  "syncedAtIst": "26 Dec 2026, 04:40 pm IST",
-  "syncedAtShortIst": "2026-12-26 16:40 IST",
-  "syncedAtUtc": "2026-12-26T11:10:08.069Z",
+  "date": "2026-12-27",
+  "syncedAtIst": "27 Dec 2026, 04:48 pm IST",
+  "syncedAtShortIst": "2026-12-27 16:48 IST",
+  "syncedAtUtc": "2026-12-27T11:18:53.564Z",
   "packages": {
     "react": {
       "name": "react",
       "version": "19.3.1",
-      "weeklyDownloads": 287473146,
-      "periodStart": "2026-12-19",
-      "periodEnd": "2026-12-25",
-      "deltaDownloads": -8571060,
-      "deltaPercent": -2.9,
+      "weeklyDownloads": 291280280,
+      "periodStart": "2026-12-20",
+      "periodEnd": "2026-12-26",
+      "deltaDownloads": 3807134,
+      "deltaPercent": 1.32,
       "stale": false
     },
     "express": {
       "name": "express",
       "version": "5.3.0",
-      "weeklyDownloads": 204669197,
-      "periodStart": "2026-12-19",
-      "periodEnd": "2026-12-25",
-      "deltaDownloads": -10040039,
-      "deltaPercent": -4.68,
+      "weeklyDownloads": 206373136,
+      "periodStart": "2026-12-20",
+      "periodEnd": "2026-12-26",
+      "deltaDownloads": 1703939,
+      "deltaPercent": 0.83,
       "stale": false
     },
     "mongoose": {
       "name": "mongoose",
       "version": "9.13.6",
-      "weeklyDownloads": 8196477,
-      "periodStart": "2026-12-19",
-      "periodEnd": "2026-12-25",
-      "deltaDownloads": -539790,
-      "deltaPercent": -6.18,
+      "weeklyDownloads": 8206055,
+      "periodStart": "2026-12-20",
+      "periodEnd": "2026-12-26",
+      "deltaDownloads": 9578,
+      "deltaPercent": 0.12,
       "stale": false
     },
     "mongodb": {
       "name": "mongodb",
       "version": "8.0.0",
-      "weeklyDownloads": 20188534,
-      "periodStart": "2026-12-19",
-      "periodEnd": "2026-12-25",
-      "deltaDownloads": -1246016,
-      "deltaPercent": -5.81,
+      "weeklyDownloads": 20381685,
+      "periodStart": "2026-12-20",
+      "periodEnd": "2026-12-26",
+      "deltaDownloads": 193151,
+      "deltaPercent": 0.96,
       "stale": false
     },
     "vite": {
       "name": "vite",
       "version": "8.4.6",
-      "weeklyDownloads": 308861517,
-      "periodStart": "2026-12-19",
-      "periodEnd": "2026-12-25",
-      "deltaDownloads": -9843128,
-      "deltaPercent": -3.09,
+      "weeklyDownloads": 312484658,
+      "periodStart": "2026-12-20",
+      "periodEnd": "2026-12-26",
+      "deltaDownloads": 3623141,
+      "deltaPercent": 1.17,
       "stale": false
     },
     "next": {
       "name": "next",
       "version": "16.5.3",
-      "weeklyDownloads": 95409330,
-      "periodStart": "2026-12-19",
-      "periodEnd": "2026-12-25",
-      "deltaDownloads": -2187499,
-      "deltaPercent": -2.24,
+      "weeklyDownloads": 96874116,
+      "periodStart": "2026-12-20",
+      "periodEnd": "2026-12-26",
+      "deltaDownloads": 1464786,
+      "deltaPercent": 1.54,
       "stale": false
     }
   },
@@ -71,8 +71,8 @@
       "url": "https://github.com/saadkamal/opensky",
       "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
       "language": "JavaScript",
-      "stars": 8649,
-      "forks": 1309,
+      "stars": 9015,
+      "forks": 1355,
       "createdAt": "2026-12-14T22:23:08Z"
     },
     {
@@ -80,8 +80,8 @@
       "url": "https://github.com/azakhary/humanoit",
       "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
       "language": "JavaScript",
-      "stars": 7924,
-      "forks": 1157,
+      "stars": 8128,
+      "forks": 1192,
       "createdAt": "2026-12-15T16:09:30Z"
     },
     {
@@ -89,8 +89,8 @@
       "url": "https://github.com/SirilLM/siri-llm",
       "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
       "language": "JavaScript",
-      "stars": 2824,
-      "forks": 323,
+      "stars": 2864,
+      "forks": 324,
       "createdAt": "2026-12-16T14:01:50Z"
     },
     {
@@ -98,18 +98,18 @@
       "url": "https://github.com/nexu-io/opentv",
       "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
       "language": "TypeScript",
-      "stars": 2608,
-      "forks": 516,
+      "stars": 2675,
+      "forks": 535,
       "createdAt": "2026-12-14T16:35:31Z"
     },
     {
-      "fullName": "Sudhendra/pretrain-index",
-      "url": "https://github.com/Sudhendra/pretrain-index",
-      "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-      "language": "TypeScript",
-      "stars": 1811,
-      "forks": 473,
-      "createdAt": "2026-12-19T21:14:14Z"
+      "fullName": "context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "language": "JavaScript",
+      "stars": 2636,
+      "forks": 167,
+      "createdAt": "2026-12-25T22:36:33Z"
     }
   ],
   "meta": {
