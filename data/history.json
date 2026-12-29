@@ -1,5 +1,5 @@
 {
-  "updatedAtIst": "28 Dec 2026, 07:00 pm IST",
+  "updatedAtIst": "29 Dec 2026, 06:23 pm IST",
   "windowDays": 30,
   "entries": [
     {
@@ -389,6 +389,36 @@
         "next": {
           "version": "16.5.3",
           "weeklyDownloads": 98685014
+        }
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "syncedAtIst": "29 Dec 2026, 06:23 pm IST",
+      "packages": {
+        "react": {
+          "version": "19.3.1",
+          "weeklyDownloads": 295045991
+        },
+        "express": {
+          "version": "5.3.0",
+          "weeklyDownloads": 206259783
+        },
+        "mongoose": {
+          "version": "9.13.7",
+          "weeklyDownloads": 8092392
+        },
+        "mongodb": {
+          "version": "8.0.0",
+          "weeklyDownloads": 20342374
+        },
+        "vite": {
+          "version": "8.4.6",
+          "weeklyDownloads": 315536707
+        },
+        "next": {
+          "version": "16.5.3",
+          "weeklyDownloads": 98414066
         }
       }
     }
