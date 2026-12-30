@@ -11,24 +11,24 @@ A **100% free, zero-dependency, cloud-automated** analytics pipeline built with 
 
 | Package | Latest Version | Weekly Downloads | Day-over-Day Change | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| [**React**](https://www.npmjs.com/package/react) (`react`) | `v19.3.1` | **295,045,991** (295.0M) | 📉 -0.41% (-1219191) | ✅ Live |
-| [**Express**](https://www.npmjs.com/package/express) (`express`) | `v5.3.0` | **206,259,783** (206.3M) | 📉 -1.38% (-2878953) | ✅ Live |
-| [**Mongoose**](https://www.npmjs.com/package/mongoose) (`mongoose`) | `v9.13.7` | **8,092,392** (8.1M) | 📉 -1.87% (-154427) | ✅ Live |
-| [**MongoDB Driver**](https://www.npmjs.com/package/mongodb) (`mongodb`) | `v8.0.0` | **20,342,374** (20.3M) | 📉 -1.51% (-312233) | ✅ Live |
-| [**Vite**](https://www.npmjs.com/package/vite) (`vite`) | `v8.4.6` | **315,536,707** (315.5M) | 📉 -0.54% (-1697908) | ✅ Live |
-| [**Next.js**](https://www.npmjs.com/package/next) (`next`) | `v16.5.3` | **98,414,066** (98.4M) | 📉 -0.27% (-270948) | ✅ Live |
+| [**React**](https://www.npmjs.com/package/react) (`react`) | `v19.3.1` | **287,227,787** (287.2M) | 📉 -2.65% (-7818204) | ✅ Live |
+| [**Express**](https://www.npmjs.com/package/express) (`express`) | `v5.3.0` | **199,202,172** (199.2M) | 📉 -3.42% (-7057611) | ✅ Live |
+| [**Mongoose**](https://www.npmjs.com/package/mongoose) (`mongoose`) | `v9.14.1` | **7,798,631** (7.8M) | 📉 -3.63% (-293761) | ✅ Live |
+| [**MongoDB Driver**](https://www.npmjs.com/package/mongodb) (`mongodb`) | `v8.0.0` | **19,654,579** (19.7M) | 📉 -3.38% (-687795) | ✅ Live |
+| [**Vite**](https://www.npmjs.com/package/vite) (`vite`) | `v8.4.6` | **306,856,725** (306.9M) | 📉 -2.75% (-8679982) | ✅ Live |
+| [**Next.js**](https://www.npmjs.com/package/next) (`next`) | `v16.5.3` | **95,426,274** (95.4M) | 📉 -3.04% (-2987792) | ✅ Live |
 
 ### 🔥 Top 5 Trending JavaScript / TypeScript Repositories
 
 | # | Repository | Language | Stars | Description |
 | :---: | :--- | :--- | :---: | :--- |
-| 1 | [**context-dot-dev/blood-browser**](https://github.com/context-dot-dev/blood-browser) | `JavaScript` | ⭐ 4,634 | A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppet... |
-| 2 | [**SirilLM/siri-llm**](https://github.com/SirilLM/siri-llm) | `JavaScript` | ⭐ 2,921 | Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 |
-| 3 | [**LiteLoaderCC/LiteloaderCC**](https://github.com/LiteLoaderCC/LiteloaderCC) | `JavaScript` | ⭐ 2,918 | 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯ |
-| 4 | [**canaone-ca/canada-one**](https://github.com/canaone-ca/canada-one) | `JavaScript` | ⭐ 1,957 | Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather an... |
-| 5 | [**Sudhendra/pretrain-index**](https://github.com/Sudhendra/pretrain-index) | `TypeScript` | ⭐ 1,837 | Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab ... |
+| 1 | [**context-dot-dev/blood-browser**](https://github.com/context-dot-dev/blood-browser) | `JavaScript` | ⭐ 5,216 | A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppet... |
+| 2 | [**LiteLoaderCC/LiteloaderCC**](https://github.com/LiteLoaderCC/LiteloaderCC) | `JavaScript` | ⭐ 3,260 | 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯ |
+| 3 | [**andrew-babo/gflow4ai**](https://github.com/andrew-babo/gflow4ai) | `TypeScript` | ⭐ 2,130 | GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any... |
+| 4 | [**canaone-ca/canada-one**](https://github.com/canaone-ca/canada-one) | `JavaScript` | ⭐ 1,955 | Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather an... |
+| 5 | [**Sudhendra/pretrain-index**](https://github.com/Sudhendra/pretrain-index) | `TypeScript` | ⭐ 1,840 | Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab ... |
 
-> **Last Synced (IST):** `29 Dec 2026, 06:23 pm IST` · **History Window:** `14/30` day(s) · **Raw Snapshot:** [`data/latest.json`](./data/latest.json)
+> **Last Synced (IST):** `30 Dec 2026, 05:33 pm IST` · **History Window:** `15/30` day(s) · **Raw Snapshot:** [`data/latest.json`](./data/latest.json)
 <!-- DASHBOARD-END -->
 
 ---
