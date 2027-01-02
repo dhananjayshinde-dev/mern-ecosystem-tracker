@@ -1,5 +1,5 @@
 {
-  "updatedAtIst": "01 Jan 2027, 06:30 pm IST",
+  "updatedAtIst": "02 Jan 2027, 05:09 pm IST",
   "windowDays": 30,
   "entries": [
     {
@@ -509,6 +509,36 @@
         "next": {
           "version": "16.5.3",
           "weeklyDownloads": 89867449
+        }
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "syncedAtIst": "02 Jan 2027, 05:09 pm IST",
+      "packages": {
+        "react": {
+          "version": "19.3.1",
+          "weeklyDownloads": 273764084
+        },
+        "express": {
+          "version": "5.3.0",
+          "weeklyDownloads": 187222506
+        },
+        "mongoose": {
+          "version": "9.14.2",
+          "weeklyDownloads": 7350047
+        },
+        "mongodb": {
+          "version": "8.0.0",
+          "weeklyDownloads": 18446818
+        },
+        "vite": {
+          "version": "8.4.6",
+          "weeklyDownloads": 291693616
+        },
+        "next": {
+          "version": "16.5.3",
+          "weeklyDownloads": 88941057
         }
       }
     }

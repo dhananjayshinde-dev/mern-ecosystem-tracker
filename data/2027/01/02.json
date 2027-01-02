@@ -1,0 +1,120 @@
+{
+  "date": "2027-01-02",
+  "syncedAtIst": "02 Jan 2027, 05:09 pm IST",
+  "syncedAtShortIst": "2027-01-02 17:09 IST",
+  "syncedAtUtc": "2027-01-02T11:39:12.075Z",
+  "packages": {
+    "react": {
+      "name": "react",
+      "version": "19.3.1",
+      "weeklyDownloads": 273764084,
+      "periodStart": "2026-12-26",
+      "periodEnd": "2027-01-01",
+      "deltaDownloads": -1420537,
+      "deltaPercent": -0.52,
+      "stale": false
+    },
+    "express": {
+      "name": "express",
+      "version": "5.3.0",
+      "weeklyDownloads": 187222506,
+      "periodStart": "2026-12-26",
+      "periodEnd": "2027-01-01",
+      "deltaDownloads": -2154863,
+      "deltaPercent": -1.14,
+      "stale": false
+    },
+    "mongoose": {
+      "name": "mongoose",
+      "version": "9.14.2",
+      "weeklyDownloads": 7350047,
+      "periodStart": "2026-12-26",
+      "periodEnd": "2027-01-01",
+      "deltaDownloads": -81920,
+      "deltaPercent": -1.1,
+      "stale": false
+    },
+    "mongodb": {
+      "name": "mongodb",
+      "version": "8.0.0",
+      "weeklyDownloads": 18446818,
+      "periodStart": "2026-12-26",
+      "periodEnd": "2027-01-01",
+      "deltaDownloads": -283155,
+      "deltaPercent": -1.51,
+      "stale": false
+    },
+    "vite": {
+      "name": "vite",
+      "version": "8.4.6",
+      "weeklyDownloads": 291693616,
+      "periodStart": "2026-12-26",
+      "periodEnd": "2027-01-01",
+      "deltaDownloads": -1455982,
+      "deltaPercent": -0.5,
+      "stale": false
+    },
+    "next": {
+      "name": "next",
+      "version": "16.5.3",
+      "weeklyDownloads": 88941057,
+      "periodStart": "2026-12-26",
+      "periodEnd": "2027-01-01",
+      "deltaDownloads": -926392,
+      "deltaPercent": -1.03,
+      "stale": false
+    }
+  },
+  "trendingRepos": [
+    {
+      "fullName": "context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "language": "JavaScript",
+      "stars": 6522,
+      "forks": 557,
+      "createdAt": "2026-12-25T22:36:33Z"
+    },
+    {
+      "fullName": "LiteLoaderCC/LiteloaderCC",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
+      "language": "JavaScript",
+      "stars": 3673,
+      "forks": 350,
+      "createdAt": "2026-12-23T04:35:10Z"
+    },
+    {
+      "fullName": "colombo-77/Trapman",
+      "url": "https://github.com/colombo-77/Trapman",
+      "description": "Endless honeypot maze for AI attack agents",
+      "language": "JavaScript",
+      "stars": 2893,
+      "forks": 418,
+      "createdAt": "2026-12-28T20:59:58Z"
+    },
+    {
+      "fullName": "andrew-babo/gflow4ai",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "language": "TypeScript",
+      "stars": 2183,
+      "forks": 69,
+      "createdAt": "2026-12-29T09:47:29Z"
+    },
+    {
+      "fullName": "canaone-ca/canada-one",
+      "url": "https://github.com/canaone-ca/canada-one",
+      "description": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
+      "language": "JavaScript",
+      "stars": 1951,
+      "forks": 6,
+      "createdAt": "2026-12-24T10:10:00Z"
+    }
+  ],
+  "meta": {
+    "packageCount": 6,
+    "repoCount": 5,
+    "warnings": []
+  }
+}
